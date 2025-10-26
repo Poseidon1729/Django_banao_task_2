@@ -1,5 +1,9 @@
-.venv/
-node_modeules/
-
+echo "venv/
+node_modules/
 __pycache__/
 *.pyc
+db.sqlite3
+*.log
+/staticfiles/
+/media/
+/.env" > .gitignore
