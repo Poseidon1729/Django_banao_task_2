@@ -1,0 +1,19 @@
+service: email-service
+
+provider:
+  name: aws
+  runtime: python3.9
+  environment:
+    EMAIL_HOST_USER: kshitish2@gmail.com
+    EMAIL_HOST_PASSWORD: qkge qryx uxtj qdph
+functions:
+  sendEmail:
+    handler: handler.send_email
+    timeout: 30
+    events:
+      - httpApi:
+          path: /send-email
+          method: POST
+
+plugins:
+  - serverless-offline

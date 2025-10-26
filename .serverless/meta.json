@@ -1,0 +1,27 @@
+{
+  "unknown": {
+    "versionFramework": "4.22.0",
+    "dashboard": {
+      "isEnabledForService": false,
+      "requiredAuthentication": true,
+      "orgFeaturesInUse": null,
+      "orgObservabilityIntegrations": null,
+      "serviceAppId": null,
+      "serviceProvider": null,
+      "instanceParameters": null
+    },
+    "command": [
+      "login"
+    ],
+    "options": {},
+    "orgId": "8049c898-9599-4d7e-bdf3-569f9d20a21f",
+    "orgName": "kshitish",
+    "userId": "6Kpg6STHFgXHlbkz2r",
+    "userName": "kshitish",
+    "serviceProviderAwsCfStackId": null,
+    "serviceProviderAwsCfStackCreated": null,
+    "serviceProviderAwsCfStackUpdated": null,
+    "serviceProviderAwsCfStackStatus": null,
+    "serviceProviderAwsCfStackOutputs": null
+  }
+}
