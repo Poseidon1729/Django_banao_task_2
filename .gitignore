@@ -1,2 +1,5 @@
-./venv
+.venv/
 node_modeules/
+
+__pycache__/
+*.pyc
